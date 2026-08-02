@@ -1,0 +1,5 @@
+interface:
+  display_name: "To Project Tickets"
+  short_description: "Split a project spec into sub-issues across the project's repos"
+policy:
+  allow_implicit_invocation: false
