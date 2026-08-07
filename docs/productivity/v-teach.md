@@ -1,14 +1,14 @@
 Quickstart:
 
 ```bash
-npx skills add mattpocock/skills --skill=v-teach
+npx skills add vitrina-drey/skills --skill=v-teach
 ```
 
 ```bash
 npx skills update v-teach
 ```
 
-[Source](https://github.com/mattpocock/skills/tree/main/skills/productivity/v-teach)
+[Source](https://github.com/vitrina-drey/skills/tree/main/skills/productivity/v-teach)
 
 ## What it does
 
@@ -44,4 +44,4 @@ The word to think with is **storage strength** — long-term retention — as op
 
 ## Where it fits
 
-`v-teach` is a reach-for-it-anytime standalone — a long-running learning project you drive session by session, not a step in a build chain. It shares no workflow with the other productivity skills; it simply owns its workspace directory and lives there. When you're unsure which skill or flow fits, [v-ask-matt](https://aihero.dev/skills-v-ask-matt) routes you.
+`v-teach` is a reach-for-it-anytime standalone — a long-running learning project you drive session by session, not a step in a build chain. It shares no workflow with the other productivity skills; it simply owns its workspace directory and lives there. When you're unsure which skill or flow fits, [v-ask-matt](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-ask-matt.md) routes you.

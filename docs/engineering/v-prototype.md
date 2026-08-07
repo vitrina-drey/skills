@@ -1,14 +1,14 @@
 Quickstart:
 
 ```bash
-npx skills add mattpocock/skills --skill=v-prototype
+npx skills add vitrina-drey/skills --skill=v-prototype
 ```
 
 ```bash
 npx skills update v-prototype
 ```
 
-[Source](https://github.com/mattpocock/skills/tree/main/skills/engineering/v-prototype)
+[Source](https://github.com/vitrina-drey/skills/tree/main/skills/engineering/v-prototype)
 
 ## What it does
 
@@ -20,7 +20,7 @@ The code is **throwaway from day one**, and marked as such. It carries no tests,
 
 Type `/v-prototype`, or the agent reaches for it automatically when a task fits.
 
-Reach for it when you have a design question that's hard to settle on paper — a state machine with cases you can't hold in your head, or a screen you can't picture until you see a few versions side by side. If instead something already built is misbehaving and you need to find out why, use [v-diagnosing-bugs](https://aihero.dev/skills-v-diagnosing-bugs); prototyping explores what to build, not why the built thing is broken.
+Reach for it when you have a design question that's hard to settle on paper — a state machine with cases you can't hold in your head, or a screen you can't picture until you see a few versions side by side. If instead something already built is misbehaving and you need to find out why, use [v-diagnosing-bugs](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-diagnosing-bugs.md); prototyping explores what to build, not why the built thing is broken.
 
 ## Two branches
 
@@ -39,4 +39,4 @@ The prototype doesn't belong in the main branch: no tests, no error handling, no
 
 ## Where it fits
 
-`v-prototype` is a reach-for-it-anytime standalone: you drop into it to resolve a design question, then drop back out. Its answer often feeds the next step — a validated state model or UI direction becomes settled input for [v-to-spec](https://aihero.dev/skills-v-to-spec) to write up, or an architectural decision worth recording via [v-domain-modeling](https://aihero.dev/skills-v-domain-modeling). When you're unsure which skill or flow fits, [v-ask-matt](https://aihero.dev/skills-v-ask-matt) routes you.
+`v-prototype` is a reach-for-it-anytime standalone: you drop into it to resolve a design question, then drop back out. Its answer often feeds the next step — a validated state model or UI direction becomes settled input for [v-to-spec](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-to-spec.md) to write up, or an architectural decision worth recording via [v-domain-modeling](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-domain-modeling.md). When you're unsure which skill or flow fits, [v-ask-matt](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-ask-matt.md) routes you.

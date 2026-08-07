@@ -60,3 +60,7 @@ General workflow tools, not code-specific.
 **Model-invoked**
 
 - **[v-grilling](./skills/productivity/v-grilling/SKILL.md)** — Interview the user relentlessly about a plan, decision, or idea until every branch of the decision tree is resolved. The reusable loop behind `v-grill-me` and `v-grill-with-docs`.
+
+---
+
+Forked from [mattpocock/skills](https://github.com/mattpocock/skills) by Matt Pocock, adapted for Vitrina's engineering workflow.

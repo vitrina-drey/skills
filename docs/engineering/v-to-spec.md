@@ -1,14 +1,14 @@
 Quickstart:
 
 ```bash
-npx skills add mattpocock/skills --skill=v-to-spec
+npx skills add vitrina-drey/skills --skill=v-to-spec
 ```
 
 ```bash
 npx skills update v-to-spec
 ```
 
-[Source](https://github.com/mattpocock/skills/tree/main/skills/engineering/v-to-spec)
+[Source](https://github.com/vitrina-drey/skills/tree/main/skills/engineering/v-to-spec)
 
 ## What it does
 
@@ -20,11 +20,11 @@ It does **not** interview you again. By the time you reach for it, the alignment
 
 You invoke this by typing `/v-to-spec` — the agent won't reach for it on its own.
 
-Reach for it once a change has been talked through and the domain language is settled, and you want that shared understanding written down before any code is written. If you *haven't* aligned yet, grill first — for that, use [v-grill-with-docs](https://aihero.dev/skills-v-grill-with-docs). To split the finished spec into tickets, use [v-to-tickets](https://aihero.dev/skills-v-to-tickets).
+Reach for it once a change has been talked through and the domain language is settled, and you want that shared understanding written down before any code is written. If you *haven't* aligned yet, grill first — for that, use [v-grill-with-docs](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-grill-with-docs.md). To split the finished spec into tickets, use [v-to-tickets](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-to-tickets.md).
 
 ## Prerequisites
 
-`v-to-spec` publishes into your issue tracker, so [setup-vitrina-skills](https://aihero.dev/skills-setup-vitrina-skills) must have configured the tracker and triage labels for this repo first. It applies the `ready-for-agent` label itself — no separate triage pass needed.
+`v-to-spec` publishes into your issue tracker, so [setup-vitrina-skills](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/setup-vitrina-skills.md) must have configured the tracker and triage labels for this repo first. It applies the `ready-for-agent` label itself — no separate triage pass needed.
 
 ## What the spec includes
 
@@ -56,4 +56,4 @@ That matters for agentic development: a good interface gives tests something dur
 v-grill-with-docs → v-to-spec → v-to-tickets → v-implement → v-code-review
 ```
 
-Reach for it after the plan and domain language are resolved, and before you break the work into implementation tickets. Its key neighbours are [v-grill-with-docs](https://aihero.dev/skills-v-grill-with-docs), which sharpens the context so the spec is precise, and [v-to-tickets](https://aihero.dev/skills-v-to-tickets), which turns the spec into a set of tickets for [v-implement](https://aihero.dev/skills-v-implement) to build. When you're unsure which skill or flow fits, [v-ask-matt](https://aihero.dev/skills-v-ask-matt) routes you.
+Reach for it after the plan and domain language are resolved, and before you break the work into implementation tickets. Its key neighbours are [v-grill-with-docs](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-grill-with-docs.md), which sharpens the context so the spec is precise, and [v-to-tickets](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-to-tickets.md), which turns the spec into a set of tickets for [v-implement](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-implement.md) to build. When you're unsure which skill or flow fits, [v-ask-matt](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-ask-matt.md) routes you.

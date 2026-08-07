@@ -1,14 +1,14 @@
 Quickstart:
 
 ```bash
-npx skills add mattpocock/skills --skill=v-codebase-design
+npx skills add vitrina-drey/skills --skill=v-codebase-design
 ```
 
 ```bash
 npx skills update v-codebase-design
 ```
 
-[Source](https://github.com/mattpocock/skills/tree/main/skills/engineering/v-codebase-design)
+[Source](https://github.com/vitrina-drey/skills/tree/main/skills/engineering/v-codebase-design)
 
 ## What it does
 
@@ -20,7 +20,7 @@ It is a **language, not a procedure**. It doesn't restructure your code or hand 
 
 Type `/v-codebase-design`, or the agent reaches for it automatically when a task fits.
 
-Reach for it when you're designing or improving a module's interface, hunting for deepening opportunities, deciding where a seam goes, or making code more testable and AI-navigable. Other skills pull it in whenever they need the deep-module vocabulary. If you want to sharpen the project's *domain* terms rather than its module design, use [v-domain-modeling](https://aihero.dev/skills-v-domain-modeling) instead; to run a whole architecture pass over an existing codebase, use [v-improve-codebase-architecture](https://aihero.dev/skills-v-improve-codebase-architecture).
+Reach for it when you're designing or improving a module's interface, hunting for deepening opportunities, deciding where a seam goes, or making code more testable and AI-navigable. Other skills pull it in whenever they need the deep-module vocabulary. If you want to sharpen the project's *domain* terms rather than its module design, use [v-domain-modeling](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-domain-modeling.md) instead; to run a whole architecture pass over an existing codebase, use [v-improve-codebase-architecture](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-improve-codebase-architecture.md).
 
 ## Deep, not shallow
 
@@ -34,10 +34,10 @@ Callers and tests cross the same seam, so a well-placed interface gives tests so
 
 ## Pulled out on purpose
 
-`v-codebase-design` is the **single source of truth** for the deep-module vocabulary, split out as its own model-invoked skill so anything can reach it. Other skills point at it rather than restating the words: [v-tdd](https://aihero.dev/skills-v-tdd) borrows it to place a seam before writing the test, [v-improve-codebase-architecture](https://aihero.dev/skills-v-improve-codebase-architecture) leans on it while restructuring existing code, and [v-to-spec](https://aihero.dev/skills-v-to-spec) speaks it when it sketches seams and deepening opportunities before writing a spec.
+`v-codebase-design` is the **single source of truth** for the deep-module vocabulary, split out as its own model-invoked skill so anything can reach it. Other skills point at it rather than restating the words: [v-tdd](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-tdd.md) borrows it to place a seam before writing the test, [v-improve-codebase-architecture](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-improve-codebase-architecture.md) leans on it while restructuring existing code, and [v-to-spec](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-to-spec.md) speaks it when it sketches seams and deepening opportunities before writing a spec.
 
 The point of keeping it standalone is that you can also reach for it on its own — as a **reference** for how to think about module design — without triggering the larger process any of those skills mandate. Fix the words once, in one place, and every design conversation inherits them.
 
 ## Where it fits
 
-`v-codebase-design` is a **reach-for-it-anytime standalone** — the shared vocabulary layer under the engineering skills. Its closest neighbour is [v-domain-modeling](https://aihero.dev/skills-v-domain-modeling), the parallel vocabulary skill for the problem domain rather than the module structure. When you're unsure which skill or flow fits, [v-ask-matt](https://aihero.dev/skills-v-ask-matt) routes you.
+`v-codebase-design` is a **reach-for-it-anytime standalone** — the shared vocabulary layer under the engineering skills. Its closest neighbour is [v-domain-modeling](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-domain-modeling.md), the parallel vocabulary skill for the problem domain rather than the module structure. When you're unsure which skill or flow fits, [v-ask-matt](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-ask-matt.md) routes you.

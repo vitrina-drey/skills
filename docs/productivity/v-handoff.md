@@ -1,14 +1,14 @@
 Quickstart:
 
 ```bash
-npx skills add mattpocock/skills --skill=v-handoff
+npx skills add vitrina-drey/skills --skill=v-handoff
 ```
 
 ```bash
 npx skills update v-handoff
 ```
 
-[Source](https://github.com/mattpocock/skills/tree/main/skills/productivity/v-handoff)
+[Source](https://github.com/vitrina-drey/skills/tree/main/skills/productivity/v-handoff)
 
 ## What it does
 
@@ -33,4 +33,4 @@ The idea to hold onto is **compaction**: a handoff is the conversation squeezed 
 
 ## Where it fits
 
-`v-handoff` is a reach-for-it-anytime standalone — it sits at the seam between two sessions rather than inside a build chain. It pairs naturally with the artifact-producing skills whose output it points at: [v-to-spec](https://aihero.dev/skills-v-to-spec), because a finished spec is exactly the kind of settled detail a handoff references instead of repeating. When you're unsure which skill fits the moment, [v-ask-matt](https://aihero.dev/skills-v-ask-matt) routes you.
+`v-handoff` is a reach-for-it-anytime standalone — it sits at the seam between two sessions rather than inside a build chain. It pairs naturally with the artifact-producing skills whose output it points at: [v-to-spec](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-to-spec.md), because a finished spec is exactly the kind of settled detail a handoff references instead of repeating. When you're unsure which skill fits the moment, [v-ask-matt](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-ask-matt.md) routes you.
