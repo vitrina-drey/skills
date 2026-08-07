@@ -1,14 +1,14 @@
 Quickstart:
 
 ```bash
-npx skills add mattpocock/skills --skill=v-grilling
+npx skills add vitrina-drey/skills --skill=v-grilling
 ```
 
 ```bash
 npx skills update v-grilling
 ```
 
-[Source](https://github.com/mattpocock/skills/tree/main/skills/productivity/v-grilling)
+[Source](https://github.com/vitrina-drey/skills/tree/main/skills/productivity/v-grilling)
 
 ## What it does
 
@@ -20,7 +20,7 @@ It asks **one question at a time** and waits for your answer before the next —
 
 Type `/v-grilling`, or the agent reaches for it automatically when a task fits — this is the underlying primitive, not a user-only entry point.
 
-Reach for it when a plan or design still has soft spots and you want them surfaced before code is written. In practice you usually invoke it through one of its two wrappers rather than by name: for a plain grilling session use [v-grill-me](https://aihero.dev/skills-v-grill-me); to have the session also write ADRs and a glossary as it goes, use [v-grill-with-docs](https://aihero.dev/skills-v-grill-with-docs).
+Reach for it when a plan or design still has soft spots and you want them surfaced before code is written. In practice you usually invoke it through one of its two wrappers rather than by name: for a plain grilling session use [v-grill-me](https://github.com/vitrina-drey/skills/tree/main/docs/productivity/v-grill-me.md); to have the session also write ADRs and a glossary as it goes, use [v-grill-with-docs](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-grill-with-docs.md).
 
 ## The decision tree
 
@@ -28,10 +28,10 @@ The mental model is a **decision tree**: every plan branches into decisions, and
 
 ## Pulled out on purpose
 
-`v-grilling` is the **single source of truth** for the interview technique, split out as a model-invoked **primitive** so every skill that needs an interview can reach it instead of reinventing one. [v-grill-me](https://aihero.dev/skills-v-grill-me) and [v-grill-with-docs](https://aihero.dev/skills-v-grill-with-docs) are its two user-invoked front doors, but [v-improve-codebase-architecture](https://aihero.dev/skills-v-improve-codebase-architecture) and [v-triage](https://aihero.dev/skills-v-triage) also lean on it to pressure-test their own decisions.
+`v-grilling` is the **single source of truth** for the interview technique, split out as a model-invoked **primitive** so every skill that needs an interview can reach it instead of reinventing one. [v-grill-me](https://github.com/vitrina-drey/skills/tree/main/docs/productivity/v-grill-me.md) and [v-grill-with-docs](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-grill-with-docs.md) are its two user-invoked front doors, but [v-improve-codebase-architecture](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-improve-codebase-architecture.md) and [v-triage](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-triage.md) also lean on it to pressure-test their own decisions.
 
 Keeping the technique in one place means you can also reach for it directly when you just want the interview — without the ADR-writing or ticket-shaping that its wrappers add on top.
 
 ## Where it fits
 
-`v-grilling` is the interview **primitive** under the main build chain: [v-grill-with-docs](https://aihero.dev/skills-v-grill-with-docs) runs it to sharpen context before [v-to-spec](https://aihero.dev/skills-v-to-spec) writes the spec. When you're unsure which entry point fits, [v-ask-matt](https://aihero.dev/skills-v-ask-matt) routes you.
+`v-grilling` is the interview **primitive** under the main build chain: [v-grill-with-docs](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-grill-with-docs.md) runs it to sharpen context before [v-to-spec](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-to-spec.md) writes the spec. When you're unsure which entry point fits, [v-ask-matt](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-ask-matt.md) routes you.

@@ -1,14 +1,14 @@
 Quickstart:
 
 ```bash
-npx skills add mattpocock/skills --skill=v-resolving-merge-conflicts
+npx skills add vitrina-drey/skills --skill=v-resolving-merge-conflicts
 ```
 
 ```bash
 npx skills update v-resolving-merge-conflicts
 ```
 
-[Source](https://github.com/mattpocock/skills/tree/main/skills/engineering/v-resolving-merge-conflicts)
+[Source](https://github.com/vitrina-drey/skills/tree/main/skills/engineering/v-resolving-merge-conflicts)
 
 ## What it does
 
@@ -20,7 +20,7 @@ It resolves by **intent**, not by text. Before touching a hunk it traces each si
 
 Type `/v-resolving-merge-conflicts`, or the agent reaches for it automatically when a task fits.
 
-Reach for this when you're mid-merge or mid-rebase and git has stopped on conflicts it can't resolve itself. It's for the conflict in front of you — not for planning the merge or for debugging behaviour that broke afterwards. If the merge is done but something's now failing for reasons you can't see, use [v-diagnosing-bugs](https://aihero.dev/skills-v-diagnosing-bugs) instead.
+Reach for this when you're mid-merge or mid-rebase and git has stopped on conflicts it can't resolve itself. It's for the conflict in front of you — not for planning the merge or for debugging behaviour that broke afterwards. If the merge is done but something's now failing for reasons you can't see, use [v-diagnosing-bugs](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-diagnosing-bugs.md) instead.
 
 ## Resolving by intent
 
@@ -37,4 +37,4 @@ That's why the primary sources matter. You can't preserve an intent you haven't 
 
 ## Where it fits
 
-A reach-for-it-anytime standalone: you invoke it at the moment a merge or rebase stalls, and it hands you back a clean, committed tree. Its natural neighbour is [v-diagnosing-bugs](https://aihero.dev/skills-v-diagnosing-bugs), because a merge that resolves cleanly but misbehaves afterwards is a diagnosis problem, not a conflict one. When you're unsure which skill fits, [v-ask-matt](https://aihero.dev/skills-v-ask-matt) routes you.
+A reach-for-it-anytime standalone: you invoke it at the moment a merge or rebase stalls, and it hands you back a clean, committed tree. Its natural neighbour is [v-diagnosing-bugs](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-diagnosing-bugs.md), because a merge that resolves cleanly but misbehaves afterwards is a diagnosis problem, not a conflict one. When you're unsure which skill fits, [v-ask-matt](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-ask-matt.md) routes you.

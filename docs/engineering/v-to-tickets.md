@@ -1,14 +1,14 @@
 Quickstart:
 
 ```bash
-npx skills add mattpocock/skills --skill=v-to-tickets
+npx skills add vitrina-drey/skills --skill=v-to-tickets
 ```
 
 ```bash
 npx skills update v-to-tickets
 ```
 
-[Source](https://github.com/mattpocock/skills/tree/main/skills/engineering/v-to-tickets)
+[Source](https://github.com/vitrina-drey/skills/tree/main/skills/engineering/v-to-tickets)
 
 ## What it does
 
@@ -20,11 +20,11 @@ Every ticket is a **tracer bullet** — a thin *vertical* slice that cuts throug
 
 You invoke this by typing `/v-to-tickets` — the agent won't reach for it on its own.
 
-Reach for it once you have an agreed plan or a written spec and you want it split into tickets. Point it at the conversation, or pass a spec or issue reference and it fetches the body and comments first. If the change hasn't been written up as a spec yet, produce one first — for that, use [v-to-spec](https://aihero.dev/skills-v-to-spec).
+Reach for it once you have an agreed plan or a written spec and you want it split into tickets. Point it at the conversation, or pass a spec or issue reference and it fetches the body and comments first. If the change hasn't been written up as a spec yet, produce one first — for that, use [v-to-spec](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-to-spec.md).
 
 ## Prerequisites
 
-`v-to-tickets` publishes into your issue tracker, so [setup-vitrina-skills](https://aihero.dev/skills-setup-vitrina-skills) must have configured the tracker and its triage label vocabulary for this repo first. On a real tracker it applies the ready-for-agent label as it publishes.
+`v-to-tickets` publishes into your issue tracker, so [setup-vitrina-skills](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/setup-vitrina-skills.md) must have configured the tracker and its triage label vocabulary for this repo first. On a real tracker it applies the ready-for-agent label as it publishes.
 
 ## One artifact, two readings
 
@@ -53,4 +53,4 @@ One shape breaks the tracer-bullet rule: a **wide refactor** — a single mechan
 v-grill-with-docs → v-to-spec → v-to-tickets → v-implement → v-code-review
 ```
 
-It sits between [v-to-spec](https://aihero.dev/skills-v-to-spec), which hands it a settled spec with user stories to slice against, and [v-implement](https://aihero.dev/skills-v-implement), which builds each ticket, driving [v-tdd](https://aihero.dev/skills-v-tdd) internally to write the tests test-first, before its [v-code-review](https://aihero.dev/skills-v-code-review) pass. Work the frontier one ticket per fresh context, clearing between them. When you're unsure which skill or flow fits, [v-ask-matt](https://aihero.dev/skills-v-ask-matt) routes you.
+It sits between [v-to-spec](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-to-spec.md), which hands it a settled spec with user stories to slice against, and [v-implement](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-implement.md), which builds each ticket, driving [v-tdd](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-tdd.md) internally to write the tests test-first, before its [v-code-review](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-code-review.md) pass. Work the frontier one ticket per fresh context, clearing between them. When you're unsure which skill or flow fits, [v-ask-matt](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-ask-matt.md) routes you.

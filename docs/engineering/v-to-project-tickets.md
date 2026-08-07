@@ -18,11 +18,11 @@ npx skills update v-to-project-tickets
 
 You invoke this by typing `/v-to-project-tickets` — the agent won't reach for it on its own.
 
-Reach for it once a project spec is published on the board and you want it split into agent-grabbable tickets across the project's repos. For a single-repo breakdown — local files or a tracker without a board — use [v-to-tickets](https://aihero.dev/skills-v-to-tickets).
+Reach for it once a project spec is published on the board and you want it split into agent-grabbable tickets across the project's repos. For a single-repo breakdown — local files or a tracker without a board — use [v-to-tickets](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-to-tickets.md).
 
 ## Prerequisites
 
-GitHub only: it needs the `gh` CLI with the `project` token scope, the board reference in `docs/agents/project-v2.md` (written by [v-to-project-spec](https://aihero.dev/skills-v-to-project-spec)), and a published spec issue to break down. All the project's repos must live under the same owner — GitHub's cross-repo sub-issues don't span owners.
+GitHub only: it needs the `gh` CLI with the `project` token scope, the board reference in `docs/agents/project-v2.md` (written by [v-to-project-spec](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-to-project-spec.md)), and a published spec issue to break down. All the project's repos must live under the same owner — GitHub's cross-repo sub-issues don't span owners.
 
 ## Home repos and boundary splits
 
@@ -40,4 +40,4 @@ The ticket step of the multi-repo chain:
 v-grill-with-docs → v-to-project-spec → v-to-project-tickets → v-implement → v-code-review
 ```
 
-It sits between [v-to-project-spec](https://aihero.dev/skills-v-to-project-spec), which hands it the parent spec on the board, and [v-implement](https://aihero.dev/skills-v-implement), run per ticket from each ticket's own repo. When you're unsure which skill or flow fits, [v-ask-matt](https://aihero.dev/skills-v-ask-matt) routes you.
+It sits between [v-to-project-spec](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-to-project-spec.md), which hands it the parent spec on the board, and [v-implement](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-implement.md), run per ticket from each ticket's own repo. When you're unsure which skill or flow fits, [v-ask-matt](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-ask-matt.md) routes you.

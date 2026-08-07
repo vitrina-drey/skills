@@ -1,14 +1,14 @@
 Quickstart:
 
 ```bash
-npx skills add mattpocock/skills --skill=v-code-review
+npx skills add vitrina-drey/skills --skill=v-code-review
 ```
 
 ```bash
 npx skills update v-code-review
 ```
 
-[Source](https://github.com/mattpocock/skills/tree/main/skills/engineering/v-code-review)
+[Source](https://github.com/vitrina-drey/skills/tree/main/skills/engineering/v-code-review)
 
 ## What it does
 
@@ -18,11 +18,11 @@ npx skills update v-code-review
 
 Type `/v-code-review`, or the agent reaches for it automatically when you ask to review a branch, a PR, work-in-progress changes, or anything "since X".
 
-Reach for this when there is a diff to judge against a known-good point and you want the two questions — *is it built right?* and *is it the right thing?* — answered independently. It runs at the end of the build loop; for actually writing the code test-first, use [v-tdd](https://aihero.dev/skills-v-tdd), and for building a whole spec into code use [v-implement](https://aihero.dev/skills-v-implement), which runs its own `/v-code-review` pass before committing.
+Reach for this when there is a diff to judge against a known-good point and you want the two questions — *is it built right?* and *is it the right thing?* — answered independently. It runs at the end of the build loop; for actually writing the code test-first, use [v-tdd](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-tdd.md), and for building a whole spec into code use [v-implement](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-implement.md), which runs its own `/v-code-review` pass before committing.
 
 ## Prerequisites
 
-The **Spec** axis needs somewhere to find the originating spec — an issue reference in the commit messages, a path you pass in, or a spec under `docs/`/`specs/`. That issue-tracker wiring comes from [setup-vitrina-skills](https://aihero.dev/skills-setup-vitrina-skills); without a spec the Spec axis simply skips and says so. The **Standards** axis needs nothing set up — it always carries a built-in Fowler smell baseline even in a repo that documents no conventions.
+The **Spec** axis needs somewhere to find the originating spec — an issue reference in the commit messages, a path you pass in, or a spec under `docs/`/`specs/`. That issue-tracker wiring comes from [setup-vitrina-skills](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/setup-vitrina-skills.md); without a spec the Spec axis simply skips and says so. The **Standards** axis needs nothing set up — it always carries a built-in Fowler smell baseline even in a repo that documents no conventions.
 
 ## Two axes, never merged
 
@@ -44,4 +44,4 @@ They run as parallel sub-agents so neither pollutes the other's context, and the
 v-grill-with-docs → v-to-spec → v-to-tickets → v-implement → v-code-review
 ```
 
-Its closest neighbour is [v-implement](https://aihero.dev/skills-v-implement), which drives the build and calls this as its own review pass before committing; upstream, the spec it checks against is produced by [v-to-spec](https://aihero.dev/skills-v-to-spec) and [v-to-tickets](https://aihero.dev/skills-v-to-tickets). When you're unsure which skill or flow fits, [v-ask-matt](https://aihero.dev/skills-v-ask-matt) routes you.
+Its closest neighbour is [v-implement](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-implement.md), which drives the build and calls this as its own review pass before committing; upstream, the spec it checks against is produced by [v-to-spec](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-to-spec.md) and [v-to-tickets](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-to-tickets.md). When you're unsure which skill or flow fits, [v-ask-matt](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-ask-matt.md) routes you.

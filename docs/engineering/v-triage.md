@@ -1,14 +1,14 @@
 Quickstart:
 
 ```bash
-npx skills add mattpocock/skills --skill=v-triage
+npx skills add vitrina-drey/skills --skill=v-triage
 ```
 
 ```bash
 npx skills update v-triage
 ```
 
-[Source](https://github.com/mattpocock/skills/tree/main/skills/engineering/v-triage)
+[Source](https://github.com/vitrina-drey/skills/tree/main/skills/engineering/v-triage)
 
 ## What it does
 
@@ -20,11 +20,11 @@ It never labels blind. Every triaged item carries exactly one **category** role 
 
 You invoke this by typing `/v-triage` and describing what you want in natural language — the agent won't reach for it on its own. "Show me anything that needs my attention", "let's look at #42", "move #42 to ready-for-agent".
 
-Reach for it when your issue tracker has raw, unevaluated reports and you want them sorted, verified, and turned into work an agent or human can pick up. To turn a settled conversation into a fresh spec instead, use [v-to-spec](https://aihero.dev/skills-v-to-spec); to split an existing spec into tickets, use [v-to-tickets](https://aihero.dev/skills-v-to-tickets). `v-triage` is the reverse direction — it processes what's *already* landed in the tracker.
+Reach for it when your issue tracker has raw, unevaluated reports and you want them sorted, verified, and turned into work an agent or human can pick up. To turn a settled conversation into a fresh spec instead, use [v-to-spec](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-to-spec.md); to split an existing spec into tickets, use [v-to-tickets](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-to-tickets.md). `v-triage` is the reverse direction — it processes what's *already* landed in the tracker.
 
 ## Prerequisites
 
-`v-triage` reads and writes your issue tracker, so [setup-vitrina-skills](https://aihero.dev/skills-setup-vitrina-skills) must have configured the tracker and the label mapping first. The role names above are **canonical** — the actual label strings in your tracker may differ, and that mapping is what setup provides. The config also decides whether external PRs count as a request surface, and who counts as external.
+`v-triage` reads and writes your issue tracker, so [setup-vitrina-skills](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/setup-vitrina-skills.md) must have configured the tracker and the label mapping first. The role names above are **canonical** — the actual label strings in your tracker may differ, and that mapping is what setup provides. The config also decides whether external PRs count as a request surface, and who counts as external.
 
 ## A PR is an issue with attached code
 
@@ -43,4 +43,4 @@ The step that separates `v-triage` from ad-hoc labelling is verification. It rep
 
 ## Where it fits
 
-`v-triage` is the **periodic maintenance** pass over your issue tracker — run it whenever reports pile up, to keep the queue sorted and the `ready-for-agent` column trustworthy. It sits at the front of the tracker, upstream of the build chain: the briefs it writes are what [v-tdd](https://aihero.dev/skills-v-tdd) later picks up to implement. When a request needs sharpening it leans on [v-grilling](https://aihero.dev/skills-v-grilling) and [v-domain-modeling](https://aihero.dev/skills-v-domain-modeling) to grill it into shape one question at a time. Its close neighbour is [v-to-spec](https://aihero.dev/skills-v-to-spec), which populates the tracker from a fresh conversation where `v-triage` processes what's already there. When you're unsure which skill or flow fits, [v-ask-matt](https://aihero.dev/skills-v-ask-matt) routes you.
+`v-triage` is the **periodic maintenance** pass over your issue tracker — run it whenever reports pile up, to keep the queue sorted and the `ready-for-agent` column trustworthy. It sits at the front of the tracker, upstream of the build chain: the briefs it writes are what [v-tdd](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-tdd.md) later picks up to implement. When a request needs sharpening it leans on [v-grilling](https://github.com/vitrina-drey/skills/tree/main/docs/productivity/v-grilling.md) and [v-domain-modeling](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-domain-modeling.md) to grill it into shape one question at a time. Its close neighbour is [v-to-spec](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-to-spec.md), which populates the tracker from a fresh conversation where `v-triage` processes what's already there. When you're unsure which skill or flow fits, [v-ask-matt](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-ask-matt.md) routes you.

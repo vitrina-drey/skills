@@ -1,14 +1,14 @@
 Quickstart:
 
 ```bash
-npx skills add mattpocock/skills --skill=v-grill-me
+npx skills add vitrina-drey/skills --skill=v-grill-me
 ```
 
 ```bash
 npx skills update v-grill-me
 ```
 
-[Source](https://github.com/mattpocock/skills/tree/main/skills/productivity/v-grill-me)
+[Source](https://github.com/vitrina-drey/skills/tree/main/skills/productivity/v-grill-me)
 
 ## What it does
 
@@ -20,14 +20,14 @@ It asks **one question at a time** and waits. It never dumps a batch of question
 
 You invoke this by typing `/v-grill-me` — the agent won't reach for it on its own.
 
-Reach for it before you build, when a plan feels roughly right but you can sense unresolved decisions hiding in it — the moment you want the soft spots found and forced into the open. If you want that same interrogation to also leave a paper trail of ADRs and a glossary behind, use [v-grill-with-docs](https://aihero.dev/skills-v-grill-with-docs) instead. And if the effort is too big to hold in one session and the route to the goal is still foggy — a greenfield project, a huge feature build — start further upstream with [v-wayfinder](https://aihero.dev/skills-v-wayfinder), which charts it as a map of decisions first and then merges back into this flow.
+Reach for it before you build, when a plan feels roughly right but you can sense unresolved decisions hiding in it — the moment you want the soft spots found and forced into the open. If you want that same interrogation to also leave a paper trail of ADRs and a glossary behind, use [v-grill-with-docs](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-grill-with-docs.md) instead. And if the effort is too big to hold in one session and the route to the goal is still foggy — a greenfield project, a huge feature build — start further upstream with [v-wayfinder](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-wayfinder.md), which charts it as a map of decisions first and then merges back into this flow.
 
 ## The decision tree
 
 The session walks the plan as a tree of decisions, resolving dependencies between them one by one — a parent decision settled before the choices that hang off it. The point is not to reach agreement quickly; it is to make every implicit call explicit, so nothing important is left silently assumed. You come out the other side with a plan whose branches have all been visited.
 
-`v-grill-me` is **stateless**: it writes nothing and leaves no workspace behind. It runs anywhere, and the only artifact is the sharpened understanding in the conversation itself. That is the deliberate contrast with [v-grill-with-docs](https://aihero.dev/skills-v-grill-with-docs), which captures the same interview as durable ADRs and a glossary.
+`v-grill-me` is **stateless**: it writes nothing and leaves no workspace behind. It runs anywhere, and the only artifact is the sharpened understanding in the conversation itself. That is the deliberate contrast with [v-grill-with-docs](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-grill-with-docs.md), which captures the same interview as durable ADRs and a glossary.
 
 ## Where it fits
 
-`v-grill-me` is a reach-for-it-anytime standalone — the pre-build stress test you run whenever a plan needs hardening. It is the stateless, user-invoked front door to the [v-grilling](https://aihero.dev/skills-v-grilling) primitive; its closest neighbour is [v-grill-with-docs](https://aihero.dev/skills-v-grill-with-docs), the stateful sibling that runs the same interview but additionally records the decisions as ADRs and a glossary. If the outcome is a spec you want written down, hand off to [v-to-spec](https://aihero.dev/skills-v-to-spec), which synthesises the settled understanding into a spec without re-interviewing you. When you're unsure which flow fits, [v-ask-matt](https://aihero.dev/skills-v-ask-matt) routes you.
+`v-grill-me` is a reach-for-it-anytime standalone — the pre-build stress test you run whenever a plan needs hardening. It is the stateless, user-invoked front door to the [v-grilling](https://github.com/vitrina-drey/skills/tree/main/docs/productivity/v-grilling.md) primitive; its closest neighbour is [v-grill-with-docs](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-grill-with-docs.md), the stateful sibling that runs the same interview but additionally records the decisions as ADRs and a glossary. If the outcome is a spec you want written down, hand off to [v-to-spec](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-to-spec.md), which synthesises the settled understanding into a spec without re-interviewing you. When you're unsure which flow fits, [v-ask-matt](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-ask-matt.md) routes you.

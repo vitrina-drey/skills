@@ -1,14 +1,14 @@
 Quickstart:
 
 ```bash
-npx skills add mattpocock/skills --skill=v-ask-matt
+npx skills add vitrina-drey/skills --skill=v-ask-matt
 ```
 
 ```bash
 npx skills update v-ask-matt
 ```
 
-[Source](https://github.com/mattpocock/skills/tree/main/skills/engineering/v-ask-matt)
+[Source](https://github.com/vitrina-drey/skills/tree/main/skills/engineering/v-ask-matt)
 
 ## What it does
 
@@ -28,4 +28,4 @@ The idea `v-ask-matt` gives you to think with is the **flow** — a path *throug
 
 ## Where it fits
 
-`v-ask-matt` is the **router** — the standalone map that sits over the whole set. It is the node every other docs page links back to as [v-ask-matt](https://aihero.dev/skills-v-ask-matt), so it never sits *in* a chain; it points *into* every chain. From here you'll most often land on [v-grill-with-docs](https://aihero.dev/skills-v-grill-with-docs), the head of the main flow, or [v-triage](https://aihero.dev/skills-v-triage), the on-ramp for work you didn't create. When even the router's own picture is stale, its [Source](https://github.com/mattpocock/skills/tree/main/skills/engineering/v-ask-matt) is the map of record.
+`v-ask-matt` is the **router** — the standalone map that sits over the whole set. It is the node every other docs page links back to as [v-ask-matt](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-ask-matt.md), so it never sits *in* a chain; it points *into* every chain. From here you'll most often land on [v-grill-with-docs](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-grill-with-docs.md), the head of the main flow, or [v-triage](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-triage.md), the on-ramp for work you didn't create. When even the router's own picture is stale, its [Source](https://github.com/vitrina-drey/skills/tree/main/skills/engineering/v-ask-matt) is the map of record.

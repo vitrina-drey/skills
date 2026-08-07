@@ -1,13 +1,13 @@
 {
-  "name": "mattpocock-skills",
-  "version": "1.2.0",
-  "description": "Matt Pocock's agent skills for real engineering — grilling, spec/ticket flows, TDD, code review, domain modelling and more. Plug-and-play, not vibe coding.",
+  "name": "vitrina-skills",
+  "version": "2.0.0",
+  "description": "Vitrina's agent skills for real engineering — grilling, spec/ticket flows, TDD, code review, domain modelling and more. Plug-and-play, not vibe coding.",
   "author": {
-    "name": "Matt Pocock",
-    "url": "https://www.aihero.dev"
+    "name": "Vitrina",
+    "url": "https://github.com/vitrina-drey/skills"
   },
-  "homepage": "https://www.aihero.dev/s/skills-newsletter",
-  "repository": "https://github.com/mattpocock/skills",
+  "homepage": "https://github.com/vitrina-drey/skills",
+  "repository": "https://github.com/vitrina-drey/skills",
   "license": "MIT",
   "keywords": [
     "engineering",

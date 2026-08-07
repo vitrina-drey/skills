@@ -1,14 +1,14 @@
 Quickstart:
 
 ```bash
-npx skills add mattpocock/skills --skill=v-domain-modeling
+npx skills add vitrina-drey/skills --skill=v-domain-modeling
 ```
 
 ```bash
 npx skills update v-domain-modeling
 ```
 
-[Source](https://github.com/mattpocock/skills/tree/main/skills/engineering/v-domain-modeling)
+[Source](https://github.com/vitrina-drey/skills/tree/main/skills/engineering/v-domain-modeling)
 
 ## What it does
 
@@ -20,7 +20,7 @@ This is the **active** discipline, not the passive one. Merely reading `CONTEXT.
 
 Type `/v-domain-modeling`, or the agent reaches for it automatically when a task fits — when you are pinning down terminology, resolving an overloaded word, or recording an architectural decision.
 
-Reach for it when the *words* are the problem: two people mean different things by "cancellation", "account" is doing three jobs, or a design conversation keeps snagging on a concept that has never been named precisely. If instead the module's *shape* is the problem — where the seam goes, how deep the interface is — use [v-codebase-design](https://aihero.dev/skills-v-codebase-design). If you want the plan itself interrogated before you build, use [v-grilling](https://aihero.dev/skills-v-grilling).
+Reach for it when the *words* are the problem: two people mean different things by "cancellation", "account" is doing three jobs, or a design conversation keeps snagging on a concept that has never been named precisely. If instead the module's *shape* is the problem — where the seam goes, how deep the interface is — use [v-codebase-design](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-codebase-design.md). If you want the plan itself interrogated before you build, use [v-grilling](https://github.com/vitrina-drey/skills/tree/main/docs/productivity/v-grilling.md).
 
 ## Prerequisites
 
@@ -37,10 +37,10 @@ The move that makes it click: when you state how something works, the skill cros
 
 ## Pulled out on purpose
 
-`v-domain-modeling` is the **single source of truth** for building the project's ubiquitous language, split out as its own model-invoked skill so any other skill can reach it. [v-grill-with-docs](https://aihero.dev/skills-v-grill-with-docs) leans on it to record terms and decisions as a grilling session runs, [v-triage](https://aihero.dev/skills-v-triage) uses it to keep tickets in the project's own words, and [v-improve-codebase-architecture](https://aihero.dev/skills-v-improve-codebase-architecture) reaches for it while it works.
+`v-domain-modeling` is the **single source of truth** for building the project's ubiquitous language, split out as its own model-invoked skill so any other skill can reach it. [v-grill-with-docs](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-grill-with-docs.md) leans on it to record terms and decisions as a grilling session runs, [v-triage](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-triage.md) uses it to keep tickets in the project's own words, and [v-improve-codebase-architecture](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-improve-codebase-architecture.md) reaches for it while it works.
 
 Keeping it standalone means you can also reach for it directly — as a **reference** for how to sharpen a model — without committing to the steps any of those skills mandate. The language lives in one place, and everything that needs it points there.
 
 ## Where it fits
 
-`v-domain-modeling` is a **reach-for-it-anytime standalone** that runs *underneath* other skills as often as at a fixed step. Its closest neighbour is [v-codebase-design](https://aihero.dev/skills-v-codebase-design), because a shared language is what lets you name a deep module and its seam precisely; downstream, a settled glossary is exactly what [v-to-spec](https://aihero.dev/skills-v-to-spec) synthesises into a spec written in the project's own words. When you're unsure which skill or flow fits, [v-ask-matt](https://aihero.dev/skills-v-ask-matt) routes you.
+`v-domain-modeling` is a **reach-for-it-anytime standalone** that runs *underneath* other skills as often as at a fixed step. Its closest neighbour is [v-codebase-design](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-codebase-design.md), because a shared language is what lets you name a deep module and its seam precisely; downstream, a settled glossary is exactly what [v-to-spec](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-to-spec.md) synthesises into a spec written in the project's own words. When you're unsure which skill or flow fits, [v-ask-matt](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-ask-matt.md) routes you.

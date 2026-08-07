@@ -1,14 +1,14 @@
 Quickstart:
 
 ```bash
-npx skills add mattpocock/skills --skill=v-grill-with-docs
+npx skills add vitrina-drey/skills --skill=v-grill-with-docs
 ```
 
 ```bash
 npx skills update v-grill-with-docs
 ```
 
-[Source](https://github.com/mattpocock/skills/tree/main/skills/engineering/v-grill-with-docs)
+[Source](https://github.com/vitrina-drey/skills/tree/main/skills/engineering/v-grill-with-docs)
 
 ## What it does
 
@@ -20,7 +20,7 @@ The grilling **leaves a paper trail**. A plain interview sharpens your thinking 
 
 You invoke this by typing `/v-grill-with-docs` — the agent won't reach for it on its own.
 
-Reach for it at the very start of a change, when the plan is still fuzzy and the domain language isn't settled, and you want to stress-test both before any code exists. If you only want the interview and don't need the artifacts, use [v-grilling](https://aihero.dev/skills-v-grilling); if the plan is already clear and you just need to pin down or record terminology, use [v-domain-modeling](https://aihero.dev/skills-v-domain-modeling). And if the change is too big to hold in one session and its route is still foggy — a greenfield project, a huge feature build — start upstream with [v-wayfinder](https://aihero.dev/skills-v-wayfinder): it charts the effort as a map of decisions, then hands back to this main flow once the way is clear.
+Reach for it at the very start of a change, when the plan is still fuzzy and the domain language isn't settled, and you want to stress-test both before any code exists. If you only want the interview and don't need the artifacts, use [v-grilling](https://github.com/vitrina-drey/skills/tree/main/docs/productivity/v-grilling.md); if the plan is already clear and you just need to pin down or record terminology, use [v-domain-modeling](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-domain-modeling.md). And if the change is too big to hold in one session and its route is still foggy — a greenfield project, a huge feature build — start upstream with [v-wayfinder](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-wayfinder.md): it charts the effort as a map of decisions, then hands back to this main flow once the way is clear.
 
 ## Prerequisites
 
@@ -47,4 +47,4 @@ What makes this variant its own skill is where the answers go. As the grill runs
 v-grill-with-docs → v-to-spec → v-to-tickets → v-implement → v-code-review
 ```
 
-It comes first, before anything is written down as a spec: it produces the shared understanding and settled vocabulary that [v-to-spec](https://aihero.dev/skills-v-to-spec) then synthesises into a spec without re-interviewing you. Its close neighbours are [v-grilling](https://aihero.dev/skills-v-grilling), the same interview without the docs, and [v-domain-modeling](https://aihero.dev/skills-v-domain-modeling), the glossary-and-ADR discipline it drives. When you're unsure which skill or flow fits, [v-ask-matt](https://aihero.dev/skills-v-ask-matt) routes you.
+It comes first, before anything is written down as a spec: it produces the shared understanding and settled vocabulary that [v-to-spec](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-to-spec.md) then synthesises into a spec without re-interviewing you. Its close neighbours are [v-grilling](https://github.com/vitrina-drey/skills/tree/main/docs/productivity/v-grilling.md), the same interview without the docs, and [v-domain-modeling](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-domain-modeling.md), the glossary-and-ADR discipline it drives. When you're unsure which skill or flow fits, [v-ask-matt](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-ask-matt.md) routes you.

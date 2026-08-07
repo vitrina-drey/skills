@@ -1,14 +1,14 @@
 Quickstart:
 
 ```bash
-npx skills add mattpocock/skills --skill=v-research
+npx skills add vitrina-drey/skills --skill=v-research
 ```
 
 ```bash
 npx skills update v-research
 ```
 
-[Source](https://github.com/mattpocock/skills/tree/main/skills/engineering/v-research)
+[Source](https://github.com/vitrina-drey/skills/tree/main/skills/engineering/v-research)
 
 ## What it does
 
@@ -18,7 +18,7 @@ npx skills update v-research
 
 Type `/v-research`, or the agent reaches for it automatically when a task turns into reading legwork.
 
-Reach for it when the next step is *finding something out* — how an API behaves, what a spec actually says, whether a claim holds — and you'd rather not stall your own thread doing the reading. For sharpening a plan by interview instead of by reading, use [v-grilling](https://aihero.dev/skills-v-grilling); for exploring what to build with throwaway code, use [v-prototype](https://aihero.dev/skills-v-prototype).
+Reach for it when the next step is *finding something out* — how an API behaves, what a spec actually says, whether a claim holds — and you'd rather not stall your own thread doing the reading. For sharpening a plan by interview instead of by reading, use [v-grilling](https://github.com/vitrina-drey/skills/tree/main/docs/productivity/v-grilling.md); for exploring what to build with throwaway code, use [v-prototype](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-prototype.md).
 
 ## Delegated legwork
 
@@ -26,4 +26,4 @@ The defining move is that the reading runs as a **background agent**. You keep w
 
 ## Where it fits
 
-A reach-for-it-anytime standalone that feeds the thinking skills: the file it produces is something to grill, plan, or design against, so it sits upstream of work like [v-grilling](https://aihero.dev/skills-v-grilling) and [to-prd](https://aihero.dev/skills-to-prd) rather than in the build chain. For the whole map, see [v-ask-matt](https://aihero.dev/skills-v-ask-matt).
+A reach-for-it-anytime standalone that feeds the thinking skills: the file it produces is something to grill, plan, or design against, so it sits upstream of work like [v-grilling](https://github.com/vitrina-drey/skills/tree/main/docs/productivity/v-grilling.md) and [to-prd](https://aihero.dev/skills-to-prd) rather than in the build chain. For the whole map, see [v-ask-matt](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-ask-matt.md).

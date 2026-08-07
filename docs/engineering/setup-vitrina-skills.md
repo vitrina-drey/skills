@@ -1,14 +1,14 @@
 Quickstart:
 
 ```bash
-npx skills add mattpocock/skills --skill=setup-vitrina-skills
+npx skills add vitrina-drey/skills --skill=setup-vitrina-skills
 ```
 
 ```bash
 npx skills update setup-vitrina-skills
 ```
 
-[Source](https://github.com/mattpocock/skills/tree/main/skills/engineering/setup-vitrina-skills)
+[Source](https://github.com/vitrina-drey/skills/tree/main/skills/engineering/setup-vitrina-skills)
 
 ## What it does
 
@@ -20,7 +20,7 @@ It writes config, it does not hard-code behaviour. The engineering chain assumes
 
 You invoke this by typing `/setup-vitrina-skills` — the agent won't reach for it on its own.
 
-Reach for it **once per repo, before the first use of any other engineering skill**. If [v-triage](https://aihero.dev/skills-v-triage), [v-to-spec](https://aihero.dev/skills-v-to-spec), or [v-to-tickets](https://aihero.dev/skills-v-to-tickets) start guessing where your issues live or applying labels that don't exist, they haven't been set up here yet. Re-run it only to switch issue trackers or start over — day-to-day tweaks are just edits to `docs/agents/*.md`.
+Reach for it **once per repo, before the first use of any other engineering skill**. If [v-triage](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-triage.md), [v-to-spec](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-to-spec.md), or [v-to-tickets](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-to-tickets.md) start guessing where your issues live or applying labels that don't exist, they haven't been set up here yet. Re-run it only to switch issue trackers or start over — day-to-day tweaks are just edits to `docs/agents/*.md`.
 
 ## The three decisions
 
@@ -40,4 +40,4 @@ The output is a set of files under `docs/agents/` — `issue-tracker.md`, `domai
 
 ## Where it fits
 
-`setup-vitrina-skills` is a **run-once setup** — the foundation the whole engineering set stands on, not a step you repeat. Its neighbours are the skills that read what it writes: [v-triage](https://aihero.dev/skills-v-triage), because it applies the label vocabulary configured here, and [v-to-spec](https://aihero.dev/skills-v-to-spec) / [v-to-tickets](https://aihero.dev/skills-v-to-tickets), because they publish into the issue tracker configured here. Run it first; everything downstream assumes it has. When you're unsure which skill or flow fits, [v-ask-matt](https://aihero.dev/skills-v-ask-matt) routes you.
+`setup-vitrina-skills` is a **run-once setup** — the foundation the whole engineering set stands on, not a step you repeat. Its neighbours are the skills that read what it writes: [v-triage](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-triage.md), because it applies the label vocabulary configured here, and [v-to-spec](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-to-spec.md) / [v-to-tickets](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-to-tickets.md), because they publish into the issue tracker configured here. Run it first; everything downstream assumes it has. When you're unsure which skill or flow fits, [v-ask-matt](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-ask-matt.md) routes you.

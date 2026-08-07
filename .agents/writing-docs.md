@@ -1,14 +1,14 @@
 # Writing docs pages
 
-Every skill in `engineering/` and `productivity/` has a human-facing **docs page** at `docs/<bucket>/<skill-name>.md` — the docs tree mirrors those two bucket folders under `skills/`. It is published at `https://aihero.dev/skills-<skill-name>`; the URL is always `skills-<skill-name>` regardless of bucket, so the docs path is repo organisation only. The page is not the skill and not a copy of `SKILL.md`. Only these two buckets are promoted; the rest (`misc/`, `personal/`, `in-progress/`, `deprecated/`) ship no docs page.
+Every skill in `engineering/` and `productivity/` has a human-facing **docs page** at `docs/<bucket>/<skill-name>.md` — the docs tree mirrors those two bucket folders under `skills/`. These pages aren't published anywhere external; other pages reference them by their GitHub path, `https://github.com/vitrina-drey/skills/tree/main/docs/<bucket>/<skill-name>.md`. The page is not the skill and not a copy of `SKILL.md`. Only these two buckets are promoted; the rest (`misc/`, `personal/`, `in-progress/`, `deprecated/`) ship no docs page.
 
 Most of these skills are **user-invoked**: the agent will never fire them for you, so *you* are the index that has to remember they exist and when to reach for them. That memory is **cognitive load**. The job of a docs page is to relieve it — to orient one reader around one skill so they can hold it in their head, know when to reach for it, and see where it sits in the system. The pages are collectively a distributed router; each is a node.
 
 Act whenever a promoted skill is added, renamed, or has its behaviour changed: create or re-sync its docs page. A rename moves the file too (`docs/<bucket>/<old>.md` → `docs/<bucket>/<new>.md`), because the published URL tracks the name; a skill that moves between `engineering/` and `productivity/` moves its docs file to the matching folder. Skills in `misc/`, `personal/`, `in-progress/`, and `deprecated/` get no page — none of those buckets is promoted. A skill moving *out* of one of them into `engineering/` or `productivity/` gains a page; one moving the other way loses it.
 
-Because these pages are published on `aihero.dev`, **every link is absolute** — never a repo-relative path. A link to another skill points at `https://aihero.dev/skills-<name>`; a link into the repo points at its full `https://github.com/mattpocock/skills/...` URL. A relative link that works in the repo breaks once published.
+**Every link is absolute** — never a repo-relative path — so a page reads correctly wherever it's opened (on GitHub, raw, or from a clone). A link to another skill's docs page points at its full `https://github.com/vitrina-drey/skills/tree/main/docs/<bucket>/<name>.md` URL; a link into the repo points at its full `https://github.com/vitrina-drey/skills/...` URL.
 
-There is no H1 — the published page takes its title from the slug.
+There is no H1 — the filename and its position under `docs/<bucket>/` already identify the page.
 
 ## Page structure
 
@@ -19,14 +19,14 @@ Fill the template below. The **fixed frame** (Quickstart block, source link, `##
 Quickstart:
 
 ```bash
-npx skills add mattpocock/skills --skill=<name>
+npx skills add vitrina-drey/skills --skill=<name>
 ```
 
 ```bash
 npx skills update <name>
 ```
 
-[Source](https://github.com/mattpocock/skills/tree/main/skills/<bucket>/<name>)
+[Source](https://github.com/vitrina-drey/skills/tree/main/skills/<bucket>/<name>)
 
 ## What it does
 
@@ -37,7 +37,7 @@ One or two plain-language paragraphs. Lead with the skill's one-sentence job, th
 How and when you reach for the skill — two beats, both effectively always present:
 
 - **Invocation mode.** State whether you type it or the agent fires it. A user-invoked skill: "You invoke this by typing `/<name>` — the agent won't reach for it on its own." A model-invoked skill: "Type `/<name>`, or the agent reaches for it automatically when a task fits."
-- **Trigger boundary.** The index entry: "reach for this when …". Where the skill is confusable with a sibling, add the other half — "for <X> instead, use [<sibling>](https://aihero.dev/skills-<sibling>)."
+- **Trigger boundary.** The index entry: "reach for this when …". Where the skill is confusable with a sibling, add the other half — "for <X> instead, use [<sibling>](https://github.com/vitrina-drey/skills/tree/main/docs/<bucket>/<sibling>.md)."
 
 ## Prerequisites
 
@@ -59,7 +59,7 @@ Always present. Situate the skill in the system in a sentence or two:
 
 - **Role.** Name it: a **chain step** (`v-grill-with-docs → v-to-spec → v-to-tickets → v-implement → v-code-review`), a **run-once setup** (`setup-vitrina-skills`), **periodic maintenance** (`v-improve-codebase-architecture`, "every few days"), or a **reach-for-it-anytime standalone** (`v-diagnosing-bugs`, `v-prototype`, `v-handoff`). A standalone's map is one honest sentence — far better than omitting the section.
 - **Neighbours.** The one or two siblings that matter, each with a because-clause, linked absolutely.
-- **The map.** Point to [v-ask-matt](https://aihero.dev/skills-v-ask-matt), the router over the whole set, so this page stays a node and never has to redraw the graph.
+- **The map.** Point to [v-ask-matt](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-ask-matt.md), the router over the whole set, so this page stays a node and never has to redraw the graph.
 
 </page-template>
 

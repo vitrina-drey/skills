@@ -1,14 +1,14 @@
 Quickstart:
 
 ```bash
-npx skills add mattpocock/skills --skill=v-tdd
+npx skills add vitrina-drey/skills --skill=v-tdd
 ```
 
 ```bash
 npx skills update v-tdd
 ```
 
-[Source](https://github.com/mattpocock/skills/tree/main/skills/engineering/v-tdd)
+[Source](https://github.com/vitrina-drey/skills/tree/main/skills/engineering/v-tdd)
 
 ## What it does
 
@@ -20,7 +20,7 @@ It will **not** write all the tests up front. Batching the tests first ("horizon
 
 Type `/v-tdd`, or the agent reaches for it automatically when a task fits — building a feature or fixing a bug test-first, or when you say "red-green-refactor".
 
-Reach for it when there's a concrete behaviour to build and you want tests that survive a refactor. If the behaviour isn't pinned down yet, settle the spec first — for that, use [v-to-spec](https://aihero.dev/skills-v-to-spec). When the work is really about the shape of the interface rather than the tests, use [v-codebase-design](https://aihero.dev/skills-v-codebase-design); `v-tdd` calls into it for the deep-module vocabulary during planning.
+Reach for it when there's a concrete behaviour to build and you want tests that survive a refactor. If the behaviour isn't pinned down yet, settle the spec first — for that, use [v-to-spec](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-to-spec.md). When the work is really about the shape of the interface rather than the tests, use [v-codebase-design](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-codebase-design.md); `v-tdd` calls into it for the deep-module vocabulary during planning.
 
 ## Red-green, one slice at a time
 
@@ -44,4 +44,4 @@ Refactoring only happens once the suite is green; never while red.
 v-grill-with-docs → v-to-spec → v-to-tickets → v-implement → v-code-review
 ```
 
-[v-implement](https://aihero.dev/skills-v-implement) is the chain's build step, and it drives `v-tdd` internally to build each ticket test-first before handing off to [v-code-review](https://aihero.dev/skills-v-code-review) — so `v-tdd` is the engine inside that step rather than a step of its own. You can also reach for it directly, whenever there's a concrete behaviour to build without a full spec. Its other neighbour is [v-codebase-design](https://aihero.dev/skills-v-codebase-design), which it leans on to find deep-module seams worth testing at. When you're unsure which skill or flow fits, [v-ask-matt](https://aihero.dev/skills-v-ask-matt) routes you.
+[v-implement](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-implement.md) is the chain's build step, and it drives `v-tdd` internally to build each ticket test-first before handing off to [v-code-review](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-code-review.md) — so `v-tdd` is the engine inside that step rather than a step of its own. You can also reach for it directly, whenever there's a concrete behaviour to build without a full spec. Its other neighbour is [v-codebase-design](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-codebase-design.md), which it leans on to find deep-module seams worth testing at. When you're unsure which skill or flow fits, [v-ask-matt](https://github.com/vitrina-drey/skills/tree/main/docs/engineering/v-ask-matt.md) routes you.
